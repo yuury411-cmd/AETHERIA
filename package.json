@@ -1,0 +1,10 @@
+
+{
+  "name": "aetheria",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aetheria - The Lost Magic City",
+  "scripts": {
+    "build:android": "npx cap sync android"
+  }
+}
